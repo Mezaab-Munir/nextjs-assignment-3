@@ -1,0 +1,6 @@
+[
+  { "id": "1", "title": "Create Next.js app with App Router", "status": "done", "details": "Scaffolded using create-next-app with TypeScript and Tailwind CSS." },
+  { "id": "2", "title": "Add shared layout and navigation", "status": "done", "details": "Header nav links plus footer with name and registration number on all pages." },
+  { "id": "3", "title": "Build API route and dynamic pages", "status": "pending", "details": "Added /api/tasks route handler and /tasks/[id] detail view." },
+  { "id": "4", "title": "Set env variable and deploy on Vercel", "status": "pending", "details": "Add APP_ENV_LABEL in Vercel project settings and verify auto-redeploy." }
+]
